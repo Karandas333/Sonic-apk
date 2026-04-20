@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic Music - Download APK</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0f0f0f;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            max-width: 480px;
+            width: 100%;
+        }
+
+        /* App Icon */
+        .app-icon {
+            width: 100px;
+            height: 100px;
+            background: #84cc16;
+            border-radius: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 28px auto;
+            box-shadow: 0 8px 32px rgba(132, 204, 22, 0.25);
+        }
+
+        .app-icon::before {
+            content: '♪';
+            font-size: 52px;
+            color: #0f0f0f;
+            font-weight: bold;
+        }
+
+        /* Title */
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 2.8rem);
+            font-weight: 800;
+            margin-bottom: 12px;
+            color: #ffffff;
+            letter-spacing: -0.02em;
+        }
+
+        /* Subtitle */
+        .hero p {
+            font-size: clamp(0.9rem, 2.5vw, 1.05rem);
+            color: #a3a3a3;
+            line-height: 1.6;
+            margin-bottom: 36px;
+            padding: 0 10px;
+        }
+
+        /* Download Button */
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 40px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #0f0f0f;
+            background: #84cc16;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.25s ease;
+            box-shadow: 0 4px 20px rgba(132, 204, 22, 0.3);
+        }
+
+        .download-btn:hover {
+            background: #65a30d;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 24px rgba(132, 204, 22, 0.4);
+        }
+
+        .download-btn:active {
+            transform: translateY(0);
+        }
+
+        .download-btn svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+            flex-shrink: 0;
+        }
+
+        /* Version Info */
+        .version-info {
+            margin-top: 24px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            color: #737373;
+            font-size: 0.8rem;
+        }
+
+        .version-info span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .version-info .dot {
+            width: 6px;
+            height: 6px;
+            background: #84cc16;
+            border-radius: 50%;
+        }
+
+        /* Mobile adjustments */
+        @media (max-width: 400px) {
+            .app-icon {
+                width: 80px;
+                height: 80px;
+                border-radius: 20px;
+                margin-bottom: 20px;
+            }
+            .app-icon::before {
+                font-size: 40px;
+            }
+            .download-btn {
+                padding: 14px 32px;
+                font-size: 1rem;
+                width: 100%;
+                justify-content: center;
+            }
+            .version-info {
+                gap: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="app-icon"></div>
+        
+        <h1>Sonic Music</h1>
+        <p>High-quality music streaming with offline playback and smart playlists.</p>
+
+        <a href="https://drive.google.com/file/d/1qHVZF5IK4HcfL0lnMOLTVMhnjo4dwNLA/view?usp=drivesdk" class="download-btn" download>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"/>
+            </svg>
+            Download Now
+        </a>
+
+        <div class="version-info">
+            <span><span class="dot"></span> v1.0.0</span>
+            <span><span class="dot"></span> <117 MB</span>
+            <span><span class="dot"></span> Android 6.0+</span>
+        </div>
+    </section>
+</body>
+</html>
